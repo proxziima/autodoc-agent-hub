@@ -1,2 +1,3 @@
 -- Custom SQL migration file, put your code below! --
-CREATE EXTENSION IF NOT EXISTS pg_search;
+-- pg_search (ParadeDB) is not available on Supabase/Neon — skipped for local dev
+-- CREATE EXTENSION IF NOT EXISTS pg_search;
